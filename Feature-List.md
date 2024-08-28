@@ -20,4 +20,5 @@ users can create a fitting, view their saved fitting, edit their current fitting
 Bonus Features
 
 BONUS- Adding additional fitting controls to simulate other device controls (besides volume)
+
 BONUS- Adding additional devices to simulate. Each device model will have a unique response and volume min and max.
