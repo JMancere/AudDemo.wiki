@@ -1,6 +1,6 @@
 MVP List
 
-AudDemo is a site that demonstrates a simple Audiological Fitting Application. Users are able to login and enter profile information. Once logged in users can add and save Audgiogram (hearing test) data to the current session and see there results across saved sessions (ideally a session would be defined as once a day, but for purposes of the demo, a session is saved per login session). Once an Audiogram is defined a user can select a demo hearing device. This is saved in session data. After a device is selected the user can then proceed to a Fitting page where they will see a demo response of the device as well as a target response in a graph. A simple volume control (that will move the response curve up and down will be available.) The resulting fitting will be saved in session data.
+AudDemo is a site that demonstrates a simple Audiological Fitting Application. Users are able to login and enter profile information. Once logged in users can add and save Audgiogram (hearing test). Once an Audiogram is defined a user can select a demo hearing device. After a device is selected the user can then proceed to a Fitting page where they will see a demo response of the device as well as a target response in a graph. A simple volume control (that will move the response curve up and down will be available.) The resulting fitting will be saved in session data.
 
 Sign up, log in, log out, edit profile, delete profile information;
 Creating, viewing, updating, deleting Audiogram data from the current session.
@@ -13,10 +13,22 @@ Users can log in.
 Users car log out.
 Users can edit profile information.
 Users can access the demo user.
-Users cannot enter/view any Audiogram or session information until logged in.
+Users cannot enter/view any Audiogram until logged in.
 
-2. Device data
-Users can create(add) a device to their session.
+2. Audiograms can be defined independently.
+Can add an audiogram.
+Can edit audiogram
+Can view audiograms
+Can delete audiogram.
+
+2. Devices can be defined independently. 
+Can add a device.
+Can edit device
+Can view devices
+Can delete device
+
+2. Fitting data
+Users can create(add) a device to their fitting.
 Users can update (switch devices) (for MVP only 1 device will be available).
 Users can view their selected device.
 Users can delete a device.
@@ -31,6 +43,6 @@ Bonus Features
 
 BONUS- Adding additional fitting controls to simulate other device controls (besides volume)
 
-BONUS- Adding additional devices to simulate. Each device model will have a unique response and volume min and max.
+BONUS- Devices will have a unique response and volume min and max.
 
 BONUS- Allowing for binaural selecting of devices in a session and fitting both devices at once.
