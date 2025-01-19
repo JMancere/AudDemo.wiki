@@ -14,8 +14,9 @@ Users car log out.
 Users can edit profile information.
 Users can access the demo user.
 Users cannot enter/view any Audiogram until logged in.
+Users can manage audiograms.
 
-2. Audiograms can be defined independently.
+2. Audiograms
 Can add an audiogram.
 Can edit audiogram
 Can view audiograms
@@ -27,17 +28,13 @@ Can edit device
 Can view devices
 Can delete device
 
-2. Fitting data
-Users can create(add) a device to their fitting.
-Users can update (switch devices) (for MVP only 1 device will be available).
-Users can view their selected device.
-Users can delete a device.
-
 3. Fitting data
-Users can create a fitting.
-Users can view a saved fitting.
-Users can edit a fitting.
-Users can delete fitting.
+Users can add a device to their fitting.
+Users can view their selected device.
+Users can delete a device from fitting.
+Users can change a device from fitting.
+
+Users can add/remove audiogram from fitting.
 
 Bonus Features
 
